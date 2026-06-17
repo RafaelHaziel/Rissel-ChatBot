@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Rissel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>RisselBot</h2>
+            <span class="status-online">Online</span>
+        </div>
+        
+        <div class="chat-box" id="chatBox">
+            <div class="message bot-message">Olá! Sou o RisselBot. Como posso te ajudar com nossos produtos hoje?</div>
+        </div>
+        
+        <form class="chat-input-area" id="chatForm">
+            <input type="text" id="userInput" placeholder="Pergunte sobre nossos produtos..." required autocomplete="off">
+            <button type="submit" id="sendBtn">Enviar</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
